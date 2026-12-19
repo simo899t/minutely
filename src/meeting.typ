@@ -33,6 +33,21 @@
   ]
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // Base template. Organisation templates wrap this via `.with(...)`.
 #let meeting(
   organisation: none,
